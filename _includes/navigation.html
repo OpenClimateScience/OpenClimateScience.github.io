@@ -1,9 +1,24 @@
+{% if page.lang == "am" %}
+{% assign en_url = page.url | remove_first: "/am" %}
+<ul>
+    <li><a class="nodeco" href="{{ site.baseurl }}/am/"><img class="brand" src="{{ site.baseurl }}/images/icon_blue_trans.png" alt="ክፍት የአየር ንብረት ሳይንስ ለግብርና"/></a></li>
+    <li><a href="{{ site.baseurl }}/am/about">ስለ እኛ</a></li>
+    <li><a href="{{ site.baseurl }}/am/curriculum">ሥርዓተ ትምህርታችን</a></li>
+    <li><a href="{{ site.baseurl }}/am/team">ቡድናችን</a></li>
+    <li><a href="{{ site.baseurl }}/am/workshops">ዐውደ ጥናቶች</a></li>
+    <li class="lang-switch"><a href="{{ site.baseurl }}{{ en_url }}" lang="en" hreflang="en">English</a></li>
+</ul>
+{% else %}
+{% assign am_url = "/am" | append: page.url %}
+{% assign am_page = site.pages | where: "url", am_url | first %}
 <ul>
     <li><a class="nodeco" href="{{ site.url }}"><img class="brand" src="{{ site.baseurl }}/images/icon_blue_trans.png"/></a></li>
     <li><a href="{{ site.baseurl }}/about">About</a></li>
     <li><a href="{{ site.baseurl }}/curriculum">Our Curriculum</a></li>
     <li><a href="{{ site.baseurl }}/team">Our Team</a></li>
     <li><a href="{{ site.baseurl }}/workshops">Workshops</a></li>
+    <li class="lang-switch"><a href="{{ site.baseurl }}{% if am_page %}{{ am_url }}{% else %}/am/{% endif %}" lang="am" hreflang="am">አማርኛ</a></li>
 </ul>
+{% endif %}
 <div style="clear: both">
 </div>

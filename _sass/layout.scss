@@ -85,6 +85,17 @@ nav ul li {
 	float: left;
 	padding-right: 30px;
 }
+nav ul li.lang-switch {
+	float: right;
+	padding-right: 0;
+	font-size: 1.1em;
+}
+
+// Amharic (Ge'ez script) pages: Open Sans has no Ethiopic glyphs
+body.lang-am {
+	font-family: 'Noto Sans Ethiopic', 'Open Sans', sans-serif;
+	line-height: 1.7;
+}
 
 .donate {
 	text-align: center;
