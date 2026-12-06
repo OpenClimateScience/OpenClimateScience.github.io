@@ -88,13 +88,66 @@ nav ul li {
 nav ul li.lang-switch {
 	float: right;
 	padding-right: 0;
-	font-size: 1.1em;
+	font-size: 1.0em;
+	a + a {
+		margin-left: 14px;
+	}
 }
 
 // Amharic (Ge'ez script) pages: Open Sans has no Ethiopic glyphs
 body.lang-am {
 	font-family: 'Noto Sans Ethiopic', 'Open Sans', sans-serif;
 	line-height: 1.7;
+}
+
+// Arabic pages: Arabic font and right-to-left layout
+body.lang-ar {
+	font-family: 'Noto Sans Arabic', 'Open Sans', sans-serif;
+	line-height: 1.8;
+
+	nav ul li {
+		float: right;
+		padding-right: 0;
+		padding-left: 30px;
+	}
+	nav ul li.lang-switch {
+		float: left;
+		padding-left: 0;
+		a + a {
+			margin-left: 0;
+			margin-right: 14px;
+		}
+	}
+	header .column:first-child {
+		@media #{$desktop} {
+			margin-right: 0;
+			margin-left: 50px;
+		}
+	}
+	footer .sponsors {
+		text-align: left;
+	}
+	.columns h2 {
+		text-align: right;
+	}
+	blockquote .meta .author {
+		margin: 0 10px 0 0;
+	}
+	blockquote .image {
+		margin: 0 15px 0 0;
+	}
+	h2.team {
+		text-align: right;
+	}
+	.bio p {
+		border-left: 0;
+		padding-left: 0;
+		border-right: 5px $trim solid;
+		padding-right: 30px;
+	}
+	img.splash-right {
+		left: 50px;
+	}
 }
 
 .donate {

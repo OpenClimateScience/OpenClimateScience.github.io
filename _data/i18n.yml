@@ -1,0 +1,25 @@
+# Site languages, in switcher order. prefix "" = English (site root).
+- code: en
+  prefix: ""
+  name: English
+  dir: ltr
+  menu: [About, Our Curriculum, Our Team, Workshops]
+  brand_alt: Open Climate Science for Agriculture
+- code: fr
+  prefix: /fr
+  name: Français
+  dir: ltr
+  menu: [À propos, Notre programme, Notre équipe, Ateliers]
+  brand_alt: Science climatique ouverte pour l'agriculture
+- code: ar
+  prefix: /ar
+  name: العربية
+  dir: rtl
+  menu: [من نحن, منهجنا, فريقنا, ورش العمل]
+  brand_alt: علم المناخ المفتوح من أجل الزراعة
+- code: am
+  prefix: /am
+  name: አማርኛ
+  dir: ltr
+  menu: [ስለ እኛ, ሥርዓተ ትምህርታችን, ቡድናችን, ዐውደ ጥናቶች]
+  brand_alt: ክፍት የአየር ንብረት ሳይንስ ለግብርና

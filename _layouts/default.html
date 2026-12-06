@@ -1,11 +1,15 @@
 <!doctype html>
-<html lang="{{ page.lang | default: 'en' }}">
+{% assign lang = page.lang | default: 'en' %}{% assign lang_info = site.data.i18n | where: "code", lang | first %}
+<html lang="{{ lang }}" dir="{{ lang_info.dir | default: 'ltr' }}">
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		{% if page.title %}<title>{{ page.title }}</title>{% endif %}
 		<link href="https://fonts.googleapis.com/css?family=Open+Sans:300" rel="stylesheet">
-		{% if page.lang == "am" %}<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;700&display=swap" rel="stylesheet">{% endif %}
+		{% if lang == "am" %}<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;700&display=swap" rel="stylesheet">{% endif %}
+		{% if lang == "ar" %}<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;700&display=swap" rel="stylesheet">{% endif %}
+		{% for l in site.data.i18n %}{% if lang == "en" %}{% assign base_url = page.url %}{% else %}{% assign base_url = page.url | remove_first: lang_info.prefix %}{% endif %}{% assign alt_url = l.prefix | append: base_url %}{% assign alt_page = site.pages | where: "url", alt_url | first %}{% if alt_page %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ site.url }}{{ site.baseurl }}{{ alt_url }}">{% endif %}
+		{% endfor %}
 		<link rel="stylesheet" href="{{ site.baseurl }}/css/screen.css">
 		<link rel="apple-touch-icon" sizes="180x180" href="{{ site.baseurl }}/apple-touch-icon.png">
 		<link rel="icon" type="image/png" href="{{ site.baseurl }}/favicon.png" sizes="32x32">
@@ -19,8 +23,8 @@
 			<script async src='https://www.google-analytics.com/analytics.js'></script>
 		{% endif %}
 	</head>
-	<body{% if page.lang == "am" %} class="lang-am"{% endif %}>
-		{% if page.lang == "am" %}{% assign company = site.data.company_am %}{% else %}{% assign company = site.data.company %}{% endif %}
+	<body{% if lang != "en" %} class="lang-{{ lang }}"{% endif %}>
+		{% assign company_key = "company_" | append: lang %}{% assign company = site.data[company_key] | default: site.data.company %}
 		<nav>
 			<div class="container">
 				{% include navigation.html %}
