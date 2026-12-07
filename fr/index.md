@@ -48,7 +48,7 @@ lang: fr
   <div class="container">
     <div class="columns">
       <div>
-        <img class="splash splash-left" style="max-width: 340px" src="{{ site.baseurl }}/images/TOPS_badge_NASA.png" alt="Badge NASA « Transform to Open Science » (TOPS)">
+        <img class="splash splash-left" style="max-width: 340px" src="{{ site.baseurl }}/images/TOPS_badge_NASA.png" alt="Badge NASA « Transform to Open Science » (TOPS)">
       </div>
       <div>
         <h2 class="editable">Transform to Open Science</h2>

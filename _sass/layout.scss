@@ -139,6 +139,10 @@ body.lang-ar {
 	h2.team {
 		text-align: right;
 	}
+	// keep the Latin-script name gloss in a heading on one line (wraps as a unit on phones)
+	h2.team small, h2.team bdi {
+		display: inline-block;
+	}
 	.bio p {
 		border-left: 0;
 		padding-left: 0;
@@ -146,7 +150,9 @@ body.lang-ar {
 		padding-right: 30px;
 	}
 	img.splash-right {
-		left: 50px;
+		@media #{$desktop} {
+			left: 50px;
+		}
 	}
 }
 

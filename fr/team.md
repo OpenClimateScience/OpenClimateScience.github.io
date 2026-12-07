@@ -14,13 +14,13 @@ lang: fr
 	<div class="bio">
 		<h2 class="team">Arthur Endsley, PhD</h2>
 		<p>
-		Arthur est chercheur (<i>Research Scientist</i>) à l'Université du Montana, où il dirige le développement et la maintenance du produit Level 4 Carbon (L4C) de la mission Soil Moisture Active Passive (SMAP) de la NASA. Le changement climatique renforçant les contraintes hydriques qui pèsent sur la productivité végétale, les liens entre les cycles du carbone et de l'eau revêtent un intérêt majeur ; il étudie activement ces liens à l'aide de modèles. Il est le chercheur principal (<i>Principal Investigator</i>, PI) de ce programme de formation en climatologie numérique financé par la NASA.
+		Arthur est chercheur (<i>Research Scientist</i>) à l'Université du Montana, où il dirige le développement et la maintenance du produit Level 4 Carbon (L4C) de la mission Soil Moisture Active Passive (SMAP) de la NASA. Le changement climatique renforçant les contraintes hydriques qui pèsent sur la productivité végétale, les liens entre les cycles du carbone et de l'eau revêtent un intérêt majeur ; il étudie activement ces liens à l'aide de modèles. Il est le chercheur principal (<i>Principal Investigator</i>, PI) de ce programme de formation en climatologie numérique financé par la NASA.
 		</p>
 	</div>
 	<div class="bio">
 		<h2 class="team">Walid Ouaret</h2>
 		<p>
-		Walid prépare un doctorat en sciences géographiques à l'Université du Maryland, College Park ; ses recherches portent sur les effets des extrêmes climatiques sur la production agricole et la sécurité alimentaire. Walid participe également à ce programme de formation en climatologie numérique financé par la NASA au titre de Co-I (<i>Co-Investigator</i>).
+		Walid prépare un doctorat en sciences géographiques à l'Université du Maryland, College Park ; ses recherches portent sur les effets des extrêmes climatiques sur la production agricole et la sécurité alimentaire. Il participe également à ce programme de formation en climatologie numérique financé par la NASA au titre de Co-I (<i>Co-Investigator</i>).
 		</p>
 	</div>
 	<div class="bio">
@@ -51,7 +51,7 @@ lang: fr
 		<h2 class="team">Mohsen Nabil, PhD</h2>
 		<p>Spécialiste de la télédétection au département des applications agricoles de la National Authority for Remote Sensing and Space Sciences (NARSS), Le Caire, Égypte</p>
 		<h2 class="team">Vrinda Desai, PhD</h2>
-		<p>Recherche postdoctorale à la North Carolina State University, à l'interface du climat, de la physique et des risques naturels</p>
+		<p>En postdoctorat à la North Carolina State University, à l'interface du climat, de la physique et des risques naturels</p>
 		<h2 class="team">Meriem Kihal </h2>
 		<p>En master de science des données et d'apprentissage automatique à Virginia Tech</p>
 	</div>

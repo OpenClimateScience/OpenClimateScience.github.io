@@ -22,7 +22,9 @@ img.logo {
 }
 img.splash-right {
 	position: relative;
-	left: -50px;
+	@media #{$desktop} {
+		left: -50px;
+	}
 }
 
 hr {
@@ -150,5 +152,12 @@ form {
 
 	&:hover {
 		background: darken($brand-color, 5%);
+	}
+}
+
+// Small screens: the home-page splash image has an inline max-width (460px) wider than a phone
+@media (max-width: 767px) {
+	img.splash {
+		max-width: 100% !important;
 	}
 }
